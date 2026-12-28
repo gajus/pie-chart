@@ -25,7 +25,6 @@ define([], function(){
           radius_outer: chart_size / 3,
           radius_label: chart_size / 3 + 20,
           percentage: true,
-          value: false,
           label_margin: 10,
           group_data: 0,
           name: function(d){ return d.name; },
